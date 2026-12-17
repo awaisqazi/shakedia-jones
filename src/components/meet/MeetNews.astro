@@ -1,7 +1,8 @@
 ---
-// In the news: three outside sources, newest first. Headlines stay in English (they are the outlets' own titles).
+// In the news: four outside sources, newest first. Keys (n1..n4) are stable ids, not display order. Headlines stay in English (they are the outlets' own titles).
 // The errata note sits under the list because some older articles repeat claims the record above does not make.
 const items = [
+  { n: 4, href: 'https://www.chicagotribune.com/2026/12/17/shakedia-jones-waukegan-council/', src: 'Lake County News-Sun', date: 'December 17, 2026', title: 'Mayor appoints Shakedia Jones new First Ward Waukegan alderman: ‘A strong, experienced voice’' },
   { n: 1, href: 'https://www.chicagotribune.com/2024/08/08/former-waukegan-olympian-shakedia-jones-honored-by-city-how-proud-this-community-is-of-you/', src: 'Lake County News-Sun', date: 'August 8, 2024', title: 'Former Waukegan Olympian Shakedia Jones honored by city' },
   { n: 2, href: 'https://www.chicagotribune.com/2016/06/20/former-waukegan-ucla-track-star-shakedia-jones-helping-youth-excel/', src: 'Chicago Tribune', date: 'June 20, 2016', title: 'Former Waukegan, UCLA track star Shakedia Jones helping youth excel' },
   { n: 3, href: 'https://uclabruins.com/sports/2013/4/17/208196576', src: 'UCLA Athletics', date: 'Player bio', title: 'Shakedia Jones, UCLA track and field' },
@@ -19,7 +20,7 @@ const items = [
         </h2>
       </div>
       <div class="news-intro">
-        <p class="section-lede" data-i18n="meet.news.lede">Coverage of her career and of FLY.</p>
+        <p class="section-lede" data-i18n="meet.news.lede">Coverage of her appointment, her career and FLY.</p>
         <p class="news-note" data-i18n="meet.news.note">Links open in a new tab.</p>
       </div>
     </div>
@@ -50,7 +51,7 @@ const items = [
   .news-intro .section-lede { margin-bottom: var(--space-sm); }
   .news-note { font-family: var(--font-label); font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; font-size: var(--text-sm); color: var(--muted); }
 
-  .news-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
+  .news-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg); }
   .news-item { display: flex; }
   .news-link {
     position: relative; display: flex; flex-direction: column; gap: var(--space-md); width: 100%;
