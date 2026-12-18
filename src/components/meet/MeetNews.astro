@@ -1,9 +1,8 @@
 ---
 // In the news: four outside sources, newest first. Keys (n1..n4) are stable ids, not display order. Headlines stay in English (they are the outlets' own titles).
-// The errata note sits under the list because some older articles repeat claims the record above does not make.
 const items = [
-  { n: 4, href: 'https://www.chicagotribune.com/2026/12/17/shakedia-jones-waukegan-council/', src: 'Lake County News-Sun', date: 'December 17, 2026', title: 'Mayor appoints Shakedia Jones new First Ward Waukegan alderman: ‘A strong, experienced voice’' },
-  { n: 1, href: 'https://www.chicagotribune.com/2024/08/08/former-waukegan-olympian-shakedia-jones-honored-by-city-how-proud-this-community-is-of-you/', src: 'Lake County News-Sun', date: 'August 8, 2024', title: 'Former Waukegan Olympian Shakedia Jones honored by city' },
+  { n: 4, href: 'https://www.chicagotribune.com/2026/12/17/shakedia-jones-waukegan-council/', src: 'Chicago Tribune', date: 'December 17, 2026', title: 'Mayor appoints Shakedia Jones new First Ward Waukegan alderman: ‘A strong, experienced voice’' },
+  { n: 1, href: 'https://www.chicagotribune.com/2024/08/08/former-waukegan-olympian-shakedia-jones-honored-by-city-how-proud-this-community-is-of-you/', src: 'Chicago Tribune', date: 'August 8, 2024', title: 'Former Waukegan Olympian Shakedia Jones honored by city' },
   { n: 2, href: 'https://www.chicagotribune.com/2016/06/20/former-waukegan-ucla-track-star-shakedia-jones-helping-youth-excel/', src: 'Chicago Tribune', date: 'June 20, 2016', title: 'Former Waukegan, UCLA track star Shakedia Jones helping youth excel' },
   { n: 3, href: 'https://uclabruins.com/sports/2013/4/17/208196576', src: 'UCLA Athletics', date: 'Player bio', title: 'Shakedia Jones, UCLA track and field' },
 ];
@@ -42,7 +41,6 @@ const items = [
         </li>
       ))}
     </ul>
-    <p class="news-errata" data-i18n="meet.news.errata">Some older articles contain errors. The outdoor, college and international record above reflects official IHSA, UCLA and World Athletics results; the indoor state titles are as reported by the campaign.</p>
   </div>
 </section>
 
@@ -65,7 +63,6 @@ const items = [
   .news-title { font-family: var(--font-display); font-weight: 700; font-size: var(--text-xl); color: var(--purple-deep); line-height: 1.2; overflow-wrap: anywhere; font-variant-numeric: lining-nums; }
   .news-go { position: absolute; top: var(--space-lg); right: var(--space-lg); --badge-size: 40px; transition: transform var(--duration-normal) var(--ease-default); }
   .news-link:hover .news-go { transform: translate(2px, -2px); }
-  .news-errata { margin-top: var(--space-lg); max-width: 70ch; font-size: var(--text-sm); color: var(--muted); line-height: 1.5; }
 
   @media (max-width: 960px) {
     .news-list { grid-template-columns: minmax(0, 1fr); }
