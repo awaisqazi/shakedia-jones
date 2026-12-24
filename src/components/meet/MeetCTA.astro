@@ -1,11 +1,12 @@
 ---
-// Closing call: on to Priorities and Get Involved, share tools, and the countdown to the primary.
+// Closing call: on to Priorities, Get Involved and Donate (when DONATE_URL is set), share tools, and the countdown to the primary.
 import ShareBar from '../ui/ShareBar.astro';
 import RaceClock from '../ui/RaceClock.astro';
 import Ribbon from '../ui/Ribbon.astro';
 import Swoosh from '../ui/Swoosh.astro';
-import { DATES } from '../../data/campaign.js';
+import { DATES, canDonate, donateHref, isExternalDonate } from '../../data/campaign.js';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const ext = isExternalDonate() ? { target: '_blank', rel: 'noopener' } : {};
 ---
 
 <section class="meet-cta bg-soft section-padding" aria-labelledby="meet-cta-title">
@@ -20,6 +21,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       <div class="cta-btns">
         <a href={`${base}/plan/`} class="btn btn-primary btn-massive" data-i18n="meet.cta.btn_plan">Read her priorities</a>
         <a href={`${base}/join/`} class="btn btn-outline btn-massive" data-i18n="meet.cta.btn_join">Get involved</a>
+        {canDonate() && <a href={donateHref(base)} class="btn btn-gold btn-massive" data-i18n="nav.donate" {...ext}>Donate</a>}
       </div>
       <ShareBar class="cta-share" />
     </div>

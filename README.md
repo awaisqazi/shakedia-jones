@@ -75,7 +75,7 @@ Other sources swap the same way (`--wide-light`, `--wide-dark`, `--stacked-light
 - **Office and ward.** The city's ward GIS puts the 300 block of George Ave in the 1st Ward. Confirm she is running for 1st Ward Alderman and that her voter registration is in Ward 1. The ward appears in `src/data/campaign.js` (`WARD`) and in copy across the i18n files.
 - **Primary.** The site now treats the Tuesday, Feb 23, 2027 primary as the headline date (she asked voters for Feb 23 on video) and names April 6, 2027 as the general election. `DATES.primary` / `DATES.general` in `src/data/campaign.js`; `public/election-day.ics` is the Feb 23 primary.
 - **Committee name**: "Friends of Shakedia Jones" is now in "Paid for by" and the donation legal line. Confirm it matches the ISBE filing once registered.
-- **Donate link.** Set `DONATE_URL` in `src/data/campaign.js`. Until then every Donate button goes to `/join/#donate`, which says online giving opens soon.
+- **Donate link.** Live: `DONATE_URL` in `src/data/campaign.js` is the campaign's ActBlue page. Every Donate button reads it; setting it to `''` hides them all.
 - **Campaign email and social accounts.** Set `EMAIL` and `SOCIALS` in `src/data/campaign.js`. Social icons stay hidden while empty.
 - **Sign-up forms.** Live: both post into the campaign's Google Forms (see "Sign-up forms" below). The campaign email (`EMAIL`) is shown in the footer; phone numbers stay off the site at the campaign's request.
 - **Plan commitments** on `/plan/` are a draft. The candidate should approve every line.

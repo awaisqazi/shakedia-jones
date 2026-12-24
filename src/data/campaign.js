@@ -7,9 +7,9 @@ export const CANDIDATE = 'Shakedia Jones';
 // (Only the footer reads it; the sign-up forms post to Google Forms, see FORMS below.)
 export const EMAIL = 'shakediafor1stward@gmail.com';
 
-// TO CONFIRM: donation page (ActBlue or similar). While empty, every Donate button is
-// hidden: a campaign must not solicit contributions before its committee (ISBE D-1) exists.
-export const DONATE_URL = '';
+// The campaign's ActBlue page, supplied 2026-12-24. Every Donate button reads this.
+// Setting it back to '' hides them all (and the /join/#donate block).
+export const DONATE_URL = 'https://secure.actblue.com/donate/shakedia-jones-1';
 
 // FLY is a 501(c)(3) and must stay separate from the campaign: no FLY links on campaign pages.
 export const FLY_URL = '';
